@@ -3,7 +3,7 @@ from django.urls import path, include
 from django.conf import settings
 from django.conf.urls.static import static
 from .views.bootstrap import VersionView
-from app_escolar_backend.views import users
+from app_escolar_backend.views import graficas, users
 from app_escolar_backend.views import auth
 from app_escolar_backend.views import alumnos
 from app_escolar_backend.views import maestros
@@ -25,6 +25,8 @@ urlpatterns = [
         path('maestros/', maestros.MaestroView.as_view()),
     #Maestro Data
         path('lista-maestros/', maestros.MaestrosAll.as_view()),
+    #Estadísticas para las gráficas (solo administrador y maestro)
+        path('estadisticas/', graficas.EstadisticasView.as_view()),
     # #Total Users
     #     path('total-usuarios/', administradores.TotalUsers.as_view()),
     #Login
