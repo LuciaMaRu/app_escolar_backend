@@ -182,3 +182,5 @@ cython_debug/
 
 # Archivos de macOS
 .DS_Store
+# Datos json
+datos.json
